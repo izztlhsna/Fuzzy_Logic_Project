@@ -1,0 +1,5 @@
+{
+  "name": "InternshipMatch AI",
+  "description": "A hybrid AI internship recommendation system using Fuzzy Logic principles and Gemini 2.5 to evaluate student profiles against market opportunities.",
+  "requestFramePermissions": []
+}
